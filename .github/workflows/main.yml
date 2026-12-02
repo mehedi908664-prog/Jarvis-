@@ -1,0 +1,10 @@
+// Example Kotlin Jetpack Compose snippet for J.A.R.V.I.S.
+package com.jarvis.assistant
+
+fun formatGreeting(name: String, language: String): String {
+    return when (language) {
+        "bn" -> "নমস্কার $name, আমি জার্ভিস।"
+        "hi" -> "नमस्ते $name, मैं जार्विस हूँ।"
+        else -> "Hello $name, J.A.R.V.I.S. is ready."
+    }
+}
